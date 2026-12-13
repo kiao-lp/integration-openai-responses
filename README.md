@@ -4,7 +4,7 @@ document:
   role: PRIMARY_SOURCE
 ---
 
-# courtier-openai-responses
+# OpenAI Responses · accès contrôlé
 
 POST fixe /v1/responses, projet, modèle choisi, entrée inline et flux de sortie du tour.
 

@@ -1,9 +1,9 @@
 ---
-name: courtier-openai-responses
+name: managed-openai-responses
 description: Utiliser openai_responses via le socket M3 pour les opérations accordées au profil.
 ---
 
-# courtier-openai-responses
+# OpenAI Responses · accès contrôlé
 
 Depuis la racine de ce skill, appelle le client avec une opération et une ressource JSON.
 

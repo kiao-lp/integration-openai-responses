@@ -1,7 +1,7 @@
 {
-  "name": "courtier-openai-responses",
-  "version": "0.1.0",
-  "description": "Client du courtier HTTP pour openai_responses",
+  "name": "managed-openai-responses",
+  "version": "0.2.0",
+  "description": "OpenAI Responses · accès contrôlé. Client du courtier HTTP pour openai_responses.",
   "targets": [
     "codex",
     "claude"
